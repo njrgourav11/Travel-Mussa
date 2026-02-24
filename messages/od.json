@@ -1,0 +1,215 @@
+{
+    "nav": {
+        "home": "ଘର",
+        "trips": "ଭ୍ରମଣ",
+        "destinations": "ଗନ୍ତବ୍ୟ",
+        "bookings": "ବୁକିଂ",
+        "about": "ଆମ ବିଷୟରେ",
+        "contact": "ଯୋଗାଯୋଗ",
+        "bookNow": "ଏବେ ବୁକ୍ କରନ୍ତୁ"
+    },
+    "hero": {
+        "badge": "10,000+ ଯାତ୍ରୀଙ୍କ ବିଶ୍ୱାସ",
+        "heading1": "ଦୁନିଆର",
+        "heading2": "ସର୍ବୋତ୍ତମ",
+        "heading3": "ଗନ୍ତବ୍ୟ ଆବିଷ୍କାର କରନ୍ତୁ",
+        "subheading": "ଆମର ବିଶେଷଜ୍ଞ ଗାଇଡ୍ ଦ୍ୱାରା ପ୍ରସ୍ତୁତ ଅସାଧାରଣ ଦୃଶ୍ୟ ଏବଂ ଅବିସ୍ମରଣୀୟ ଅଭିଜ୍ଞତା।",
+        "searchPlaceholder": "ଆପଣ କୁଆଡ଼େ ଯିବାକୁ ଚାହୁଁଛନ୍ତି?",
+        "searchButton": "ଖୋଜନ୍ତୁ",
+        "cta": "ଭ୍ରମଣ ଦେଖନ୍ତୁ"
+    },
+    "featured": {
+        "badge": "ଆପଣଙ୍କ ପାଇଁ ବଛା",
+        "title": "ବିଶେଷ ଭ୍ରମଣ",
+        "subtitle": "ଆମର ସର୍ବୋତ୍ତମ ଭ୍ରମଣ ଅନୁଭବ କରନ୍ତୁ",
+        "viewAll": "ସମସ୍ତ ଭ୍ରମଣ ଦେଖନ୍ତୁ"
+    },
+    "destinations": {
+        "badge": "ଲୋକପ୍ରିୟ ସ୍ଥାନ",
+        "title": "ଶ୍ରେଷ୍ଠ ଗନ୍ତବ୍ୟ",
+        "subtitle": "ବିଶ୍ୱର ସବୁଠୁ ଲୋକପ୍ରିୟ ଗନ୍ତବ୍ୟ ଦ୍ୱାରା ଅନୁପ୍ରାଣିତ ହୁଅନ୍ତୁ",
+        "explore": "ଅନ୍ୱେଷଣ",
+        "trips": "ଭ୍ରମଣ"
+    },
+    "whyUs": {
+        "badge": "ଆମକୁ କାହିଁକି ବଛିବେ",
+        "title": "ଆତ୍ମବିଶ୍ୱାସ ସହ ଭ୍ରମଣ",
+        "subtitle": "ଆମେ ପ୍ରତ୍ୟେକ ଭ୍ରମଣ ଯାଦୁଗର, ସୁରକ୍ଷିତ ଏବଂ ସ୍ୱ-ଯୋଜନା ଦ୍ୱାରା ବନେଇଥାଉ",
+        "stats": {
+            "years": "ବର୍ଷ ଅଭିଜ୍ଞତା",
+            "travelers": "ଖୁସି ଯାତ୍ରୀ",
+            "destinations": "ଗନ୍ତବ୍ୟ",
+            "rating": "ହରାହରି ରେଟିଂ"
+        },
+        "features": {
+            "guide": {
+                "title": "ବିଶେଷଜ୍ଞ ଗାଇଡ୍",
+                "desc": "ଆମର ଗାଇଡ୍ ସୁରକ୍ଷିତ ଅଭିଜ୍ଞତା ସୁନିଶ୍ଚିତ କରନ୍ତି।"
+            },
+            "price": {
+                "title": "ସର୍ବୋତ୍ତମ ମୂଲ୍ୟ ଗ୍ୟାରେଣ୍ଟି",
+                "desc": "ଆମ ଯେକୌଣସି ମୂଲ୍ୟ ସହ ମେଳ ଖୁଡ଼ନ୍ତୁ।"
+            },
+            "support": {
+                "title": "24/7 ସହାୟତା",
+                "desc": "ଯେଉଁଠି ଥାଆନ୍ତୁ, ସର୍ବଦା ସହାୟ।"
+            },
+            "custom": {
+                "title": "କଷ୍ଟମ ପ୍ୟାକେଜ",
+                "desc": "ଆପଣଙ୍କ ସ୍ୱପ୍ନ ଭ୍ରମଣ ପାଇଁ ବ୍ୟକ୍ତିଗତ ଯୋଜନା।"
+            }
+        }
+    },
+    "testimonials": {
+        "badge": "ସେ କ'ଣ କୁହନ୍ତି",
+        "title": "ଖୁସି ଯାତ୍ରୀ",
+        "subtitle": "ହଜାର ହଜାର ଯାତ୍ରୀ ଆମ ଉପରେ ବିଶ୍ୱାସ ରଖନ୍ତି"
+    },
+    "newsletter": {
+        "badge": "ଅଦ୍ୟତନ ରୁହନ୍ତୁ",
+        "title": "ଭ୍ରମଣ ଅଣୁପ୍ରେରଣ ପାଆନ୍ତୁ",
+        "subtitle": "ଏକ୍ସକ୍ଲୁସିଭ ଡିଲ ଏବଂ ଟ୍ରାଭେଲ ଟ୍ ®ପ୍ ° ® ପାଇଁ ସଦସ୍ୟ ହୁଅନ୍ତୁ",
+        "placeholder": "ଆପଣଙ୍କ ଇମେଲ ଦିଅନ୍ତୁ",
+        "button": "ସଦସ୍ୟ ହୁଅନ୍ତୁ",
+        "privacy": "ଆମ ଆପଣଙ୍କ ଗୋପନୀୟତା ସମ୍ମାନ।"
+    },
+    "trips": {
+        "title": "ସମସ୍ତ ଭ୍ରମଣ",
+        "subtitle": "ଆମର ଭ୍ରମଣ ଅଭିଜ୍ଞ ସଂଗ୍ରହ",
+        "search": "ଭ୍ରମଣ ଖୋଜନ୍ତୁ...",
+        "filter": {
+            "all": "ସମସ୍ତ",
+            "adventure": "ସାହସ",
+            "cultural": "ସାଂସ୍କୃତିକ",
+            "beach": "ସମୁଦ୍ର ସୈକତ",
+            "mountain": "ପର୍ବତ",
+            "wildlife": "ବଣ୍ୟଜୀବ",
+            "luxury": "ଲଗ୍ ° ° ° °ୁ ®ି"
+        },
+        "sortBy": "ସ୍ଥିତ ଅନୁସାର",
+        "sort": {
+            "popular": "ଅଧିକ ଲୋକ ପ୍ରିୟ",
+            "priceLow": "ମୂଲ୍ୟ: କମ ରୁ ଅଧିକ",
+            "priceHigh": "ମୂଲ୍ୟ: ଅଧିକ ରୁ କମ",
+            "duration": "ଅବଧି"
+        },
+        "days": "ଦିନ",
+        "from": "ଠାରୁ",
+        "perPerson": "ପ୍ରତି ବ୍ୟକ୍ତି",
+        "rating": "ରେଟିଂ",
+        "viewDetails": "ବିବରଣ ଦେଖନ୍ତୁ",
+        "bookNow": "ଏବେ ବୁକ୍ କରନ୍ତୁ",
+        "noTrips": "ଆପଣଙ୍କ ମାନଦଣ୍ଡ ଅନୁଯାୟୀ କୌଣସି ଭ୍ରମଣ ମିଳିଲା ନାହିଁ।",
+        "loading": "ଭ୍ରମଣ ଲୋଡ ହ ରହିଛି..."
+    },
+    "tripDetail": {
+        "overview": "ସଂକ୍ଷିପ୍ତ ବିବରଣ",
+        "itinerary": "ଭ୍ରମଣ ସୂଚୀ",
+        "inclusions": "ଯାହା ଅନ୍ତର୍ଭୁକ୍ତ",
+        "gallery": "ଗ୍ୟାଲେରି",
+        "bookTrip": "ଏହି ଭ୍ରମଣ ବୁକ୍ କରନ୍ତୁ",
+        "duration": "ଅବଧି",
+        "groupSize": "ଦଳ ଆକାର",
+        "difficulty": "କଠିନ ସ୍ତର",
+        "startDate": "ଆରମ୍ଭ ତାରିଖ",
+        "price": "ମୂଲ୍ୟ",
+        "included": "ଅନ୍ତର୍ଭୁକ୍ତ",
+        "notIncluded": "ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ",
+        "day": "ଦିନ"
+    },
+    "bookings": {
+        "title": "ଭ୍ରମଣ ବୁକ୍ କରନ୍ତୁ",
+        "subtitle": "ଆପଣଙ୍କ ସ୍ଥାନ ଆରକ୍ଷଣ ପାଇଁ ବିବରଣ ଭରନ୍ତୁ",
+        "form": {
+            "name": "ପୁରା ନାମ",
+            "email": "ଇମେଲ ଠିକଣା",
+            "phone": "ଫୋନ ନଂ",
+            "travelers": "ଯାତ୍ରୀ ସଂଖ୍ୟା",
+            "date": "ଭ୍ରମଣ ତାରିଖ",
+            "trip": "ଭ୍ରମଣ ବଛନ୍ତୁ",
+            "notes": "ବିଶେଷ ଅନୁରୋଧ",
+            "submit": "ବୁକିଂ ନିଶ୍ଚିତ କରନ୍ତୁ",
+            "submitting": "ପ୍ରକ୍ରିୟା ଚାଲୁ..."
+        },
+        "success": "ବୁକିଂ ନିଶ୍ଚିତ ହୋଇଛି! ଆମ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଯୋଗ ଦେବୁ।",
+        "error": "କଣ ଭୁଲ ହଇଗଲା। ପୁଣି ଚେଷ୍ଟ।",
+        "myBookings": {
+            "title": "ମୋ ବୁକିଂ",
+            "subtitle": "ଆପଣଙ୍କ ବୁକିଂ ଦେଖିବ ପାଇଁ ଇ ମ ।",
+            "lookup": "ବୁକ ଖ ",
+            "noBookings": "ଏ ଇ *** ।"
+        },
+        "status": {
+            "pending": "ବ ক ",
+            "confirmed": "ନ  .",
+            "cancelled": "ब  ."
+        }
+    },
+    "about": {
+        "badge": "ଆମ କହାଣୀ",
+        "title": "ଭ୍ରମଣ ପ୍ରତି ଆଗ୍ ® ° ",
+        "subtitle": "2010 ରେ ପ୍ ®ତ ® ® ®ି ®ତ, Mussa Travel ।",
+        "mission": {
+            "title": "ଆମ ଲ ®ñ ® ®ñ",
+            "desc": "TA E A TA E TA A A."
+        },
+        "vision": {
+            "title": "ଆମ ® ® ® ",
+            "desc": "A TA A A TA A A A."
+        },
+        "team": {
+            "title": "ଆମ ®ଟ ® ® ® ",
+            "subtitle": "A IA A A A A"
+        }
+    },
+    "contact": {
+        "badge": "ଯୋ ® ® ® ® ",
+        "title": "ą ® ® ® ® TA ",
+        "subtitle": "TA TA? Ā IA A A A.",
+        "form": {
+            "name": "ÅA  ",
+            "email": "ÅA E ",
+            "subject": "  ",
+            "message": "ÅA ",
+            "submit": "A E ",
+            "submitting": "A TA..."
+        },
+        "info": {
+            "address": "A  ",
+            "phone": "A ",
+            "email": "E ",
+            "hours": "A  "
+        },
+        "success": "A E ! Ā 24 A A A.",
+        "error": "A TA. A A."
+    },
+    "footer": {
+        "tagline": "ବିଶ୍ୱ ® ® ® ® ® ®ୁ ®ୁ ® ।",
+        "quickLinks": "ShortCut ®  ",
+        "support": "SA ® ®  ",
+        "helpCenter": "Help ®  ",
+        "privacy": "PrivacyPolicy  ® ",
+        "terms": "Terms ® ® ",
+        "cancellation": "Cancel ® ® ",
+        "followUs": "Follow ® ® ",
+        "newsletter": "News Letter",
+        "subscribe": "Subscribe",
+        "rights": "All rights reserved.",
+        "madeWith": "Made with"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "retry": "Try Again",
+        "close": "Close",
+        "readMore": "Read More",
+        "learnMore": "Learn More",
+        "viewAll": "View All",
+        "backHome": "Back to Home",
+        "notFound": "Page Not Found",
+        "notFoundDesc": "The page you are looking for does not exist.",
+        "currency": "₹",
+        "night": "RA  ",
+        "day": "D  "
+    }
+}
